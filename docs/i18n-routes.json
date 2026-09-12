@@ -663,6 +663,44 @@
       }
     },
     {
+      "path": "blog/zeta-ai",
+      "title": {
+        "zh": "Zeta AI 好玩吗？玩家入坑前先搞懂这款 AI 角色扮演平台",
+        "en": "Is Zeta AI Worth Trying? A Player's Guide to the AI Roleplay Platform",
+        "ja": "Zeta AIは面白い？始める前に知りたいAIロールプレイ・プラットフォームガイド",
+        "ko": "Zeta AI, 재밌을까? 시작 전에 알아두면 좋은 AI 롤플레잉 플랫폼 가이드",
+        "tw": "Zeta AI 好玩嗎？玩家入坑前先搞懂這款 AI 角色扮演平台"
+      },
+      "languages": [
+        "zh",
+        "en",
+        "ja",
+        "ko",
+        "tw"
+      ],
+      "status": {
+        "zh": "published",
+        "en": "published",
+        "ja": "published",
+        "ko": "published",
+        "tw": "published"
+      },
+      "sitemap": {
+        "zh": true,
+        "en": true,
+        "ja": true,
+        "ko": true,
+        "tw": true
+      },
+      "hidden": {
+        "zh": true,
+        "en": true,
+        "ja": true,
+        "ko": true,
+        "tw": true
+      }
+    },
+    {
       "path": "contact",
       "title": {
         "zh": "联系 NEXWORLD - 加入 AI 文字冒险玩家社区",
