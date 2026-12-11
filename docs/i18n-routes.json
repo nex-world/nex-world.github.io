@@ -891,6 +891,24 @@
       }
     },
     {
+      "path": "mortal-cultivation",
+      "title": {
+        "zh": "修仙人生模拟：从凡人开始"
+      },
+      "languages": [
+        "zh"
+      ],
+      "status": {
+        "zh": "published"
+      },
+      "sitemap": {
+        "zh": true
+      },
+      "hidden": {
+        "zh": false
+      }
+    },
+    {
       "path": "support",
       "title": {
         "zh": "支持 NEXWORLD - 资助 AI 文字冒险游戏开发",
